@@ -377,7 +377,7 @@ HPE Project/
     ├── tools/sast_scan.py             # Bandit sidecar (POST_CODE)
     ├── utils/                         # llm, payloads, boundaries, placeholders
     ├── phase_bridge/                  # Phase-1 snapshots + drift_report
-    ├── shim_data/sentinel.db          # SQLite run/artifact store (gitignored)
+    ├── shim_data/sentinel.db          # SQLite stories/runs store (tracked)
     ├── repo_cache/                    # App under test (local only, gitignored)
     ├── tests/                         # Unit tests
     ├── workspace/                     # Generated pytest runs (gitignored)

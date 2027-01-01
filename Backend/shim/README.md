@@ -31,8 +31,8 @@ See [`sentinel-qa-architecture.md`](../sentinel-qa-architecture.md) §D–§E.
 
 ## Storage
 
-- SQLite: `Backend/shim_data/sentinel.db`
-- Run workspaces: `Backend/workspace/runs/<run_id>/`
+- SQLite: `Backend/shim_data/sentinel.db` (tracked — stories, run history, and completed-run reports)
+- Run workspaces: `Backend/workspace/runs/<run_id>/` (gitignored — generated pytest and per-run state)
 
 ## Staged pipeline
 

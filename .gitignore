@@ -14,6 +14,7 @@ build/
 .DS_Store
 Thumbs.db
 
-# Shim runtime data (SQLite run/artifact store)
-Backend/shim_data/
-
+# Shim runtime data. The SQLite file is tracked so stories and completed
+# runs survive a clone. Ignore WAL/SHM sidecars and any other files.
+Backend/shim_data/*
+!Backend/shim_data/sentinel.db
